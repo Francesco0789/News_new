@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<title>Il Giornale dell'Industria</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Libre+Baskerville&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+body {
+    background: #f5f5f5;
+    margin: 0;
+}
+
+.page {
+    width: 950px;
+    margin: 30px auto;
+    background: white;
+    padding: 40px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.15);
+    font-family: 'Libre Baskerville', serif;
+}
+
+.header {
+    border-bottom: 2px solid black;
+    text-align: center;
+    padding-bottom: 10px;
+}
+
+.header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    margin: 0;
+}
+
+.date {
+    font-size: 13px;
+    color: gray;
+}
+
+.eyebrow {
+    color: #666;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+.title {
+    font-family: 'Playfair Display', serif;
+    font-size: 44px;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.subtitle {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.quote {
+    font-style: italic;
+    font-size: 20px;
+    border-left: 4px solid #ccc;
+    padding-left: 15px;
+    margin: 20px 0;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}
+
+.text {
+    column-count: 2;
+    column-gap: 25px;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.text p {
+    margin-bottom: 15px;
+}
+
+.image {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.image img {
+    width: 180px;
+    border-radius: 8px;
+}
+
+.sidebar {
+    border-left: 1px solid #ddd;
+    padding-left: 20px;
+}
+
+.box {
+    margin-bottom: 25px;
+}
+
+.box h3 {
+    font-size: 16px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+}
+
+.footer {
+    margin-top: 30px;
+    font-style: italic;
+    text-align: center;
+    border-top: 1px solid #ddd;
+    padding-top: 15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="page">
+
+<div class="header">
+    <h1>IL GIORNALE DELL’INDUSTRIA</h1>
+    <div class="date">Sabato 07 marzo 2026</div>
+</div>
+
+<div class="eyebrow">
+INDUSTRIA 4.0 / IL PROGETTO ITALIANO CHE PORTA L’INTELLIGENZA ARTIFICIALE NEL CUORE DELLA PRODUZIONE
+</div>
+
+<div class="title">
+Dati che prevengono, macchine che imparano: l’IA di Francesco Giordano rivoluziona l’estrusione plastica
+</div>
+
+<div class="subtitle">
+Un innovativo progetto di Data Mining trasforma il monitoraggio industriale in un sistema predittivo capace di ridurre guasti e scarti.
+</div>
+
+<div class="quote">
+“Il vero vantaggio competitivo oggi non è produrre di più, ma capire prima.”
+</div>
+
+<div class="grid">
+
+<div>
+
+
+
+<div class="text">
+<div class="byline">
+DI REDAZIONE TECH
+</div>
+<p>
+Nel panorama dell’Industria 4.0, la capacità di leggere e interpretare i dati in tempo reale rappresenta una leva sempre più strategica per migliorare efficienza, qualità e continuità produttiva. Non si tratta più solo di raccogliere informazioni, ma di trasformarle in decisioni rapide e intelligenti.
+</p>
+
+<p>
+È proprio in questo scenario che si inserisce il progetto sviluppato da Francesco Giordano, che applica tecniche avanzate di Machine Learning al monitoraggio delle linee di estrusione plastica, introducendo un approccio innovativo capace di anticipare i problemi prima che si manifestino.
+</p>
+
+<p>
+La soluzione sviluppata introduce un sistema evoluto di anomaly detection, progettato per individuare comportamenti anomali nei processi industriali in modo proattivo. Basato sul framework ML.NET e sull’algoritmo SrCnn, il software analizza in modo continuo i dati provenienti dai sensori industriali collegati ai PLC.
+</p>
+
+<p>
+A differenza dei tradizionali sistemi basati su soglie statiche, questo approccio consente di intercettare anche anomalie sottili e contestuali, spesso invisibili ai metodi convenzionali. Il sistema non si limita a segnalare valori fuori norma, ma riconosce pattern anomali rispetto allo storico operativo.
+</p>
+
+<p>
+Durante l’analisi di un ordine di produzione, il sistema ha identificato precocemente una deriva termica che avrebbe potuto compromettere la qualità finale del prodotto. L’intervento tempestivo ha permesso di evitare scarti, ridurre i tempi di fermo e mantenere elevati standard qualitativi.
+</p>
+
+<p>
+Si tratta di un passaggio significativo: il controllo qualità evolve da funzione reattiva a strumento predittivo, capace di supportare decisioni operative in tempo reale.
+</p>
+
+<p>
+Oltre alla componente analitica, il progetto integra un’interfaccia grafica intuitiva sviluppata in C#, che consente agli operatori di visualizzare l’andamento della produzione e individuare rapidamente eventuali criticità.
+</p>
+
+<p>
+Il lavoro di Giordano dimostra come l’integrazione tra Data Mining e sistemi industriali possa generare un impatto tangibile: riduzione degli sprechi, maggiore affidabilità degli impianti e miglioramento continuo della qualità.
+</p>
+
+</div>
+
+</div>
+
+<div class="sidebar">
+
+<div class="box">
+<h3><i class="fa fa-user"></i> Identikit del progetto</h3>
+<div class="image" style="margin-bottom:20px; text-align:center;">
+    <img src="file:///C:\Users\francesco.giordano\OneDrive - Impresoft Group\Immagini\foto_profilo_2.png"
+         style="width:100%; max-width:220px; border-radius:6px;">
+    <div style="font-size:11px; margin-top:5px;">
+        Francesco Giordano, sviluppatore del sistema
+    </div>
+</div>
+</div>
+
+<div class="box">
+<h3><i class="fa fa-code"></i> Tecnologie</h3>
+<p>C#, ML.NET 3.0.1, SQL Server</p>
+</div>
+
+<div class="box">
+<h3><i class="fa fa-brain"></i> Algoritmo</h3>
+<p>SrCnn (Spectral Residual CNN)</p>
+</div>
+
+<div class="box">
+<h3><i class="fa fa-industry"></i> Ambiente</h3>
+<p>Estrusione plastica su linee con PLC Siemens</p>
+</div>
+
+</div>
+
+</div>
+
+<!-- SEZIONE RISULTATI -->
+
+<div style="
+    margin-top:40px;
+    background:#f1f1f1;
+    border:1px solid #d0d0d0;
+    padding:20px 25px;
+">
+
+    <h2 style="font-family:'Playfair Display', serif; font-size:20px;">
+        RISULTATI E PROSPETTIVE: VERSO UNA FABBRICA PREDITTIVA
+    </h2>
+
+    <p style="font-size:14px;">
+        Il progetto evidenzia come il Data Mining sia ormai centrale nella manifattura avanzata.
+    </p>
+
+    <div style="display:grid; grid-template-columns: repeat(4,1fr); border-top:1px solid #ccc; border-bottom:1px solid #ccc;">
+
+        <div style="padding:20px; border-right:1px solid #ccc;">
+            <i class="fa fa-chart-line"></i>
+            <h4>RIDUZIONE DEGLI SPRECHI</h4>
+            <p>Riduzione significativa degli sprechi.</p>
+        </div>
+
+        <div style="padding:20px; border-right:1px solid #ccc;">
+            <i class="fa fa-wrench"></i>
+            <h4>MANUTENZIONE PREDITTIVA</h4>
+            <p>Interventi prima del guasto.</p>
+        </div>
+
+        <div style="padding:20px; border-right:1px solid #ccc;">
+            <i class="fa fa-shield-alt"></i>
+            <h4>QUALITÀ SUPERIORE</h4>
+            <p>Standard qualitativi elevati.</p>
+        </div>
+
+        <div style="padding:20px;">
+            <i class="fa fa-industry"></i>
+            <h4>CONTINUITÀ OPERATIVA</h4>
+            <p>Produzione stabile e affidabile.</p>
+        </div>
+
+    </div>
+
+    <p style="text-align:center; font-style:italic; margin-top:15px;">
+        Dalla reazione all’anticipazione: il futuro è predittivo.
+    </p>
+
+</div>
+
+<div class="footer">
+Una direzione chiara verso la fabbrica del futuro: più intelligente, più efficiente, sempre più guidata dai dati.
+</div>
+
+</div>
+
+</body>
+</html>
